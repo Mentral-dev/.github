@@ -35,7 +35,7 @@ Mentral.dev Studio is an independent software development studio focused on crea
 | Project | Description |
 | --- | --- |
 | [Mentral API](https://github.com/Mentral-dev/mentral-api) | Official Python SDK for Mentral ID |
-| [random_bot] (https://github.com/Mentral-dev/random_bot) |  Multifunctional Telegram entertainment bot with mini-games, virtual economy and seasonal events |
+| [random_bot](https://github.com/Mentral-dev/random_bot) |  Multifunctional Telegram entertainment bot with mini-games, virtual economy and seasonal events |
 
 ---
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.png" alt="Mentral.dev Studio" width="100%">
+<img src="./banner-v2.png" alt="Mentral.dev Studio" width="100%">
 
 # Mentral.dev Studio >_
 
